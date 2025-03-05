@@ -1,1 +1,64 @@
-TBD
+# DigiByte Community Links
+
+Welcome! Below is a collection of community resources and social media links related to the DigiByte blockchain. **We encourage everyone to follow @DigiBytCoin on X for the latest updates.**
+
+---
+
+## Community Driven Social Media
+
+### X (formerly Twitter)
+- **Primary**: [https://x.com/DigiByteCoin](https://x.com/DigiByteCoin)
+
+### Other Platforms
+- **Facebook**: [https://www.facebook.com/digibytecoin/](https://www.facebook.com/digibytecoin/)
+- **LinkedIn**: [https://www.linkedin.com/company/digibyte-payment-network](https://www.linkedin.com/company/digibyte-payment-network)
+- **Instagram**: [https://www.instagram.com/officialdigibytecoin/](https://www.instagram.com/officialdigibytecoin/)
+- **YouTube**: [https://www.youtube.com/@DigiByteGlobalCommunity](https://www.youtube.com/@DigiByteGlobalCommunity)
+- **Reddit**: [https://www.reddit.com/r/DigiByte/](https://www.reddit.com/r/DigiByte/)
+- **Medium**: [https://medium.com/@DigiByte_Official](https://medium.com/@DigiByte_Official)
+- **Discord**: [https://dsc.gg/DigiByteDiscord](https://dsc.gg/DigiByteDiscord)
+
+---
+
+## Other Community Resources
+
+- **DigiByte Alliance**  
+  Website: [https://www.dgballiance.org](https://www.dgballiance.org)  
+  The DigiByte Alliance is a US-based non-profit foundation (501(c)(3)) focused on advancing DigiByte’s adoption.
+
+- **DigiByte Awareness Team (DGBAT)**  
+  Website: [https://dgbat.org](https://dgbat.org)  
+  A community-driven outreach initiative promoting DigiByte via marketing, education, and more.
+
+- **DigiByte Wiki**  
+  [https://github.com/DigiByte-Core/digibyte/wiki](https://github.com/DigiByte-Core/digibyte/wiki)  
+  An online, community-maintained encyclopedia for everything DigiByte.
+
+- **DigiByte Developers**  
+  - GitHub: [https://github.com/DigiByte-Core/digibyte](https://github.com/DigiByte-Core/digibyte)  
+  - Gitter: [https://gitter.im/DigiByte-Core/protocol](https://gitter.im/DigiByte-Core/protocol)
+
+- **DigiByte Support**  
+  [https://dgbsupport.digiassetx.com](https://dgbsupport.digiassetx.com)  
+  (Note: This opens a Telegram chat window.)
+
+---
+
+## Telegram Groups 
+
+> Below are DGB Community Telegram Chats
+
+- **DGB Alerts** – [https://t.me/DGBalerts](https://t.me/DGBalerts)  
+- **General Discussion** – [https://t.me/DigiByteCoin](https://t.me/DigiByteCoin)  
+- **Support** – [https://dgbsupport.digiassetx.com](https://dgbsupport.digiassetx.com)  
+- **Developers** – [https://t.me/DigiByteDevelopers](https://t.me/DigiByteDevelopers)  
+- **Mining** – [https://t.me/dgbmining](https://t.me/dgbmining)  
+- **Marketing** – [https://t.me/DigiByteMarketing](https://t.me/DigiByteMarketing)  
+- **Speculation (DGB Waves)** – [https://t.me/dgbwaves](https://t.me/dgbwaves)  
+- **Translations** – [https://t.me/DigiByteTranslations](https://t.me/DigiByteTranslations)  
+- **All DigiByte Groups** – [https://t.me/OfficialDigiByteGroups](https://t.me/OfficialDigiByteGroups)
+
+---
+
+**Thanks for joining the DigiByte community!**  
+If you have questions, feel free to reach out on any of the channels above. Again, for quick news and announcements, [**follow DigiByte on X**](https://x.com/DigiByteCoin).  
