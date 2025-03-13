@@ -42,6 +42,9 @@ Welcome! Below is a collection of community resources and social media links rel
   [https://dgbsupport.digiassetx.com](https://dgbsupport.digiassetx.com)  
   (Note: This opens a Telegram chat window.)
 
+- **Digi-ID Supported Services**  
+  - ChangeAngel (https://changeangel.io) 
+  - Hash Altcoin (https://hashaltcoin.com)   
 ---
 
 ## Telegram Groups 
