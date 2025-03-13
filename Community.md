@@ -49,6 +49,11 @@ Welcome! Below is a collection of community resources and social media links rel
 - **Debit Cards**  
   - Crypto.com (https://crypto.com/cards) 
   - Bitpanda (https://bitpanda.com/card)  
+
+- **Tools and Solutions**  
+  - DigiNode Tools (https://diginode.tools) 
+  - GetBlock (https://getblock.io/nodes/dgb/)  
+  - NowNodes (https://nownodes.io/nodes/digibyte-dgb)
 ---
 
 ## Telegram Groups 
