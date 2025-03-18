@@ -45,7 +45,10 @@ Welcome! Below is a collection of community resources and social media links rel
 - **Digi-ID Supported Services**  
   - ChangeAngel (https://changeangel.io) 
   - Hash Altcoin (https://hashaltcoin.com) 
- 
+
+- **Point of Sale Apps**  
+  - CoinPayments (https://coinpayments.net) 
+
 - **Debit Cards**  
   - Crypto.com (https://crypto.com/cards) 
   - Bitpanda (https://bitpanda.com/card)  
