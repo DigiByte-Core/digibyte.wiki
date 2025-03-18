@@ -53,6 +53,13 @@ Welcome! Below is a collection of community resources and social media links rel
   - Crypto.com (https://crypto.com/cards) 
   - Bitpanda (https://bitpanda.com/card)  
 
+- **Digi-ID Apps** 
+  - Coinomi iOS (https://apps.apple.com/us/app/coinomi-wallet/id1333588809)
+  - Coinomi Android (https://play.google.com/store/apps/details?id=com.coinomi.wallet)
+  - Ownbit iOS (https://apps.apple.com/us/app/ownbit-cold-multisig-wallet/id1321798216)
+  - Ownbit Android (https://play.google.com/store/apps/details?id=com.bitbill.www)
+  - Digi-ID Desktop (https://github.com/RenzoDD/digiid-desktop/releases/)
+
 - **Tools and Solutions**  
   - DigiNode Tools (https://diginode.tools) 
   - GetBlock (https://getblock.io/nodes/dgb/)  
