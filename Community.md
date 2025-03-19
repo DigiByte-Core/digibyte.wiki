@@ -49,6 +49,7 @@ Welcome! Below is a collection of community resources and social media links rel
   - OKX (https://okx.com)
   - Kucoin (https://kucoin.com) 
   - ChangeAngel (https://changeangel.io) 
+  - ChangeNOW (https://changenow.io)
   
 - **Digi-ID Supported Services**  
   - ChangeAngel (https://changeangel.io) 
