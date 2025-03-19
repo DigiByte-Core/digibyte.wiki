@@ -64,6 +64,15 @@ Welcome! Below is a collection of community resources and social media links rel
   - DigiNode Tools (https://diginode.tools) 
   - GetBlock (https://getblock.io/nodes/dgb/)  
   - NowNodes (https://nownodes.io/nodes/digibyte-dgb)
+
+- **Third Party Software Wallets**  
+  - Coinomi (https://www.coinomi.com/asset/digibyte/) 
+  - OwnBit (https://ownbit.io/en/)  
+  - Edge (https://edge.app/)
+  - Exodus (https://www.exodus.com/digibyte-wallet-dgb)
+  - Atomic (https://atomicwallet.io/digibyte-wallet)
+  - Trust Wallet (https://trustwallet.com/digibyte-wallet) 
+  - Guarda (https://guarda.com/)
 ---
 
 ## Telegram Groups 
