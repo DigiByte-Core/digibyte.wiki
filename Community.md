@@ -42,6 +42,14 @@ Welcome! Below is a collection of community resources and social media links rel
   [https://dgbsupport.digiassetx.com](https://dgbsupport.digiassetx.com)  
   (Note: This opens a Telegram chat window.)
 
+- **Exchanges**  
+  - DCRDEX (https://dex.decred.org)
+  - Binance US (https://binance.us)
+  - Crypto.com (https://crypto.com)
+  - OKX (https://okx.com)
+  - Kucoin (https://kucoin.com) 
+  - ChangeAngel (https://changeangel.io) 
+  
 - **Digi-ID Supported Services**  
   - ChangeAngel (https://changeangel.io) 
   - Hash Altcoin (https://hashaltcoin.com) 
