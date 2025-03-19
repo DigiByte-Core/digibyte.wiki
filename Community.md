@@ -81,10 +81,9 @@ Welcome! Below is a collection of community resources and social media links rel
   - SafePal (https://www.safepal.com/en/)
   - SecuX (https://secuxtech.com/)
   - D'Cent (https://www.dcentwallet.com/en) 
-
+---
 **Wallet Disclaimer**
 All the Third-Party wallets introduced here are hosted by their own servers or application stores. We have no responsibility for possible issues you may have about any Third-Party wallet. In such case you should contact the related wallet's support service.
----
 
 ## Telegram Groups 
 
