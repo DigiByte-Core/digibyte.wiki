@@ -74,7 +74,8 @@ Welcome! Below is a collection of community resources and social media links rel
   - Trust Wallet (https://trustwallet.com/digibyte-wallet) 
   - Guarda (https://guarda.com/)
   - NOW Wallet (https://walletnow.app/)
-
+  - Komodo Wallet - (https://atomicdex.io)
+  
 - **Third Party Hardware Wallets**  
   - Bitfi (https://phone.bitfi.com/) 
   - Ledger (https://www.ledger.com/coin/wallet/digibyte)  
