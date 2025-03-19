@@ -73,6 +73,14 @@ Welcome! Below is a collection of community resources and social media links rel
   - Atomic (https://atomicwallet.io/digibyte-wallet)
   - Trust Wallet (https://trustwallet.com/digibyte-wallet) 
   - Guarda (https://guarda.com/)
+
+- **Third Party Hardware Wallets**  
+  - Bitfi (https://phone.bitfi.com/) 
+  - Ledger (https://www.ledger.com/coin/wallet/digibyte)  
+  - KeepKey (https://www.keepkey.com/)
+  - SafePal (https://www.safepal.com/en/)
+  - SecuX (https://secuxtech.com/)
+  - D'Cent (https://www.dcentwallet.com/en) 
 ---
 
 ## Telegram Groups 
