@@ -73,6 +73,7 @@ Welcome! Below is a collection of community resources and social media links rel
   - Atomic (https://atomicwallet.io/digibyte-wallet)
   - Trust Wallet (https://trustwallet.com/digibyte-wallet) 
   - Guarda (https://guarda.com/)
+  - NOW Wallet (https://walletnow.app/)
 
 - **Third Party Hardware Wallets**  
   - Bitfi (https://phone.bitfi.com/) 
