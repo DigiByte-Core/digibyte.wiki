@@ -73,6 +73,8 @@ Welcome! Below is a collection of community resources and social media links rel
   - DigiNode Tools (https://diginode.tools) 
   - GetBlock (https://getblock.io/nodes/dgb/)  
   - NowNodes (https://nownodes.io/nodes/digibyte-dgb)
+  - Blockchair (https://blockchair.com/digibyte)
+  - 3xpl (https://3xpl.com/digibyte)
 
 - **Third Party Software Wallets**  
   - Coinomi (https://www.coinomi.com/asset/digibyte/) 
