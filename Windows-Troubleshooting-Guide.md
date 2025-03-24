@@ -78,4 +78,4 @@ This guide is designed to help you diagnose and resolve crashes with the DigiByt
 
 ---
 
-Follow these steps to pinpoint the cause of crashes and take the necessary corrective actions. If you find more information using this guide, please paste the details here and let us know.
+Follow these steps to pinpoint the cause of crashes and take the necessary corrective actions. If you find more information using this guide, please create a GitHub issue, paste the details, and let us know.
