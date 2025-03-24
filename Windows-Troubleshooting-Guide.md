@@ -1,10 +1,24 @@
 # Windows DigiByte Core Wallet Troubleshooting Guide
 
-This guide is designed to help you diagnose and resolve crashes with the DigiByte Core Wallet on Windows. It covers how to check Windows Event Viewer logs, review wallet-specific debug logs, monitor system resources, and consider other common causes like antivirus interference or permission issues.
+This guide is designed to help you diagnose and resolve crashes with the DigiByte Core Wallet on Windows. **Before proceeding with any other troubleshooting steps, please use Task Manager to ensure your system has at least 12 GB of available RAM.** This is a critical requirement for the smooth operation of the wallet.
 
 ---
 
-## 1. Check Windows Event Viewer Logs
+## 1. Check System Resources with Task Manager
+
+### Verify Available Memory:
+- **Open Task Manager:**
+  - Press **Ctrl + Shift + Esc** or right-click the taskbar and select **Task Manager**.
+- **Review Memory Allocation:**
+  - Click the **Performance** tab and select **Memory** to view current usage.
+  - Confirm that your system has at least **12 GB of available RAM**.
+- **If Memory is Low:**
+  - Close unnecessary applications to free up memory.
+  - Consider upgrading your system's RAM if you consistently run low on available memory.
+
+---
+
+## 2. Check Windows Event Viewer Logs
 
 ### Open Event Viewer:
 - Press **Windows + R**.
@@ -20,7 +34,7 @@ This guide is designed to help you diagnose and resolve crashes with the DigiByt
 
 ---
 
-## 2. Review DigiByte Core Wallet Logs
+## 3. Review DigiByte Core Wallet Logs
 
 ### Locate the Debug Log:
 - Navigate to the wallet’s data directory, typically at:  
@@ -35,12 +49,12 @@ This guide is designed to help you diagnose and resolve crashes with the DigiByt
 
 ---
 
-## 3. Additional Troubleshooting Steps
+## 4. Additional Troubleshooting Steps
 
 ### Antivirus and Security Software:
 - **Interference:** Antivirus programs might incorrectly flag wallet components.
   - Temporarily disable the antivirus to see if the crash persists.
-  - Add the Digibyte Core Wallet to the antivirus exclusion list if necessary.
+  - Add the DigiByte Core Wallet to the antivirus exclusion list if necessary.
 
 ### Running as Administrator:
 - Right-click the DigiByte Core Wallet shortcut.
@@ -56,20 +70,6 @@ This guide is designed to help you diagnose and resolve crashes with the DigiByt
 
 ---
 
-## 4. Monitor System Resources with Task Manager
-
-### Checking Memory Usage:
-- **Open Task Manager:**
-  - Press **Ctrl + Shift + Esc** or right-click the taskbar and select **Task Manager**.
-- **Review Memory Allocation:**
-  - Click the **Performance** tab and select **Memory** to view current usage.
-  - Ensure that your system has at least **12 GB of available RAM** for the DigiByte Core Wallet to run smoothly.
-- **If Memory is Low:**
-  - Close unnecessary applications to free up memory.
-  - Consider upgrading your system's RAM if you consistently run low on available memory.
-
----
-
 ## 5. Advanced: Reindexing and Resyncing
 
 - If the debug log suggests blockchain data corruption:
@@ -78,7 +78,4 @@ This guide is designed to help you diagnose and resolve crashes with the DigiByt
 
 ---
 
-Follow these steps to pinpoint the cause of crashes and take the necessary corrective actions. This guide is intended to be a quick reference for anyone troubleshooting issues with the DigiByte Core Wallet on Windows.
-
-
-See if you can find more information with the above guide and if you do please paste info here and let us know.
+Follow these steps to pinpoint the cause of crashes and take the necessary corrective actions. If you find more information using this guide, please paste the details here and let us know.
