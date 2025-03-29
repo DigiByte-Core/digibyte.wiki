@@ -55,6 +55,10 @@ Welcome! Below is a collection of community resources and social media links rel
   - ChangeAngel (https://changeangel.io) 
   - Hash Altcoin (https://hashaltcoin.com) 
 
+- **DigiAsset Supported Services**  
+  - DigiByte Domains (https://digibytedomains.com) 
+  - DigiNexum (https://diginexum.trade) 
+
 - **Point of Sale Apps**  
   - CoinPayments (https://coinpayments.net) 
 
