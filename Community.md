@@ -1,6 +1,6 @@
 # DigiByte Community Links
 
-Welcome! Below is a collection of community resources and social media links related to the DigiByte blockchain. **We encourage everyone to follow @DigiBytCoin on X for the latest updates.**
+Welcome! Below is a collection of community resources and social media links related to the DigiByte blockchain. **We encourage everyone to follow @DigiByteCoin on X for the latest updates.**
 
 ---
 
