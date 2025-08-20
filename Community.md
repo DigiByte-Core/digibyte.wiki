@@ -50,6 +50,7 @@ Welcome! Below is a collection of community resources and social media links rel
   - Kucoin (https://kucoin.com) 
   - ChangeAngel (https://changeangel.io) 
   - ChangeNOW (https://changenow.io)
+  - CoinoSwap (https://coinoswap.com)
   
 - **Digi-ID Supported Services**  
   - ChangeAngel (https://changeangel.io) 
