@@ -48,12 +48,10 @@ Welcome! Below is a collection of community resources and social media links rel
   - Crypto.com (https://crypto.com)
   - OKX (https://okx.com)
   - Kucoin (https://kucoin.com) 
-  - ChangeAngel (https://changeangel.io) 
   - ChangeNOW (https://changenow.io)
   - CoinoSwap (https://coinoswap.com)
   
 - **Digi-ID Supported Services**  
-  - ChangeAngel (https://changeangel.io) 
   - Hash Altcoin (https://hashaltcoin.com) 
 
 - **DigiAsset Supported Services**  
