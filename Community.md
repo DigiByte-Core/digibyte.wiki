@@ -78,7 +78,8 @@ Welcome! Below is a collection of community resources and social media links rel
   - NowNodes (https://nownodes.io/nodes/digibyte-dgb)
   - Blockchair (https://blockchair.com/digibyte)
   - 3xpl (https://3xpl.com/digibyte)
-  - Chainquiry (https://chainquiry.com/projects/digidollar/)
+  - Chainquiry (DD) (https://chainquiry.com/projects/digidollar/)
+  - Chainquiry (DGB) (https://chainquiry.com/projects/digibyte/)
 
 - **Third Party Software Wallets**  
   - Coinomi (https://www.coinomi.com/asset/digibyte/) 
