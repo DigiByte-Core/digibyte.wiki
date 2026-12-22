@@ -35,10 +35,6 @@ Welcome! Below is a collection of community resources and social media links rel
   - GitHub: [https://github.com/DigiByte-Core/digibyte](https://github.com/DigiByte-Core/digibyte)  
   - Gitter: [https://gitter.im/DigiByte-Core/protocol](https://gitter.im/DigiByte-Core/protocol)
 
-- **DigiByte Support**  
-  [https://dgbsupport.digiassetx.com](https://dgbsupport.digiassetx.com)  
-  (Note: This opens a Telegram chat window.)
-
 - **Exchanges**  
   - Binance US (https://binance.us)
   - Crypto.com (https://crypto.com)
@@ -66,7 +62,6 @@ Welcome! Below is a collection of community resources and social media links rel
   - Digi-ID Desktop (https://github.com/RenzoDD/digiid-desktop/releases/)
 
 - **Tools and Solutions**  
-  - DigiNode Tools (https://diginode.tools) 
   - GetBlock (https://getblock.io/nodes/dgb/)  
   - NowNodes (https://nownodes.io/nodes/digibyte-dgb)
   - Blockchair (https://blockchair.com/digibyte)
